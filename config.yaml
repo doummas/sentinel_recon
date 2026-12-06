@@ -1,0 +1,45 @@
+general:
+  default_mode: passive
+  default_threads: 25
+  default_rate_limit: 10.0
+  request_timeout: 12
+  output_dir: output
+  user_agents:
+    - "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+    - "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+
+api_keys:
+  virustotal: ""
+  securitytrails: ""
+  shodan: ""
+
+ports:
+  targets:
+    - 80
+    - 443
+    - 8080
+    - 8443
+    - 8000
+    - 3000
+    - 22
+    - 21
+
+crawler:
+  max_depth: 2
+  excluded_extensions:
+    - .jpg
+    - .jpeg
+    - .png
+    - .gif
+    - .webp
+    - .svg
+    - .ico
+    - .css
+    - .woff
+    - .woff2
+    - .ttf
+    - .eot
+    - .mp4
+    - .mp3
+    - .pdf
+    - .zip
